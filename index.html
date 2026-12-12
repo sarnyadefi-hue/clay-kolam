@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kolam Katak, Clay Stop-Motion</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #f3e3c2; }
+  #stage { position: fixed; inset: 0; }
+  #stage canvas { display: block; }
+  /* lensa makro: tepi atas bawah lembut, vignette hangat, grain halus */
+  .lens { position: fixed; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(to bottom, rgba(243,227,194,.55), rgba(243,227,194,0) 16%, rgba(243,227,194,0) 84%, rgba(120,84,40,.28)),
+      radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 58%, rgba(90,58,24,.26) 100%);
+  }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div class="lens"></div>
+<script src="three.min.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
